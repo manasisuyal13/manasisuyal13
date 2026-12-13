@@ -76,7 +76,7 @@ _Learning. Building. Growing._
 | **[Superstore Sales Analysis](https://github.com/manasisuyal13/superstore-sales-analysis)** 🛒 | Analyzed sales trends & profit loss patterns | Python, SQL, Pandas |
 | **[Marketing Funnel & ROI Dashboard](https://github.com/manasisuyal13/marketing-funnel-roi-dashboard)** 📈 | Tracked marketing KPIs and ROI metrics | Python, SQL, Power BI |
 | **[Resume Screener Tool](https://github.com/manasisuyal13/resume-screener)** 📄 | Parsed resumes & scored match using fuzzy logic | Python, PyMuPDF, fuzzywuzzy |
-| **[LLM Eval Scheduler](https://github.com/manasisuyal13/llm-eval-scheduler)** ⏰ ([Live](https://llm-eval-scheduler.onrender.com/)) | Scheduled LLM evaluations with score, latency and cost tracking, plus alerts | Python, FastAPI, SQLite, Groq API |
+| **[Cronify - Job Scheduler](https://github.com/manasisuyal13/cronify-job-scheduler)** ⏰ | OS-level job scheduler with error logging | Python, Tkinter, Threading |
 | **[Sign Language Detection](https://github.com/manasisuyal13/sign_language_detection)** 🤟 | ASL recognition using CNN + Text-to-Speech | Python, OpenCV, CNN |
 | **[Multilingual Sentiment Analyzer](https://github.com/manasisuyal13/sentiment-analysis)** 🌐 | Sentiment analysis for English & Hindi | Flask, NLTK, TextBlob |
 
